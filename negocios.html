@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEODOMI | Sublimación para Negocios (B2B)</title>
+    <meta name="description" content="Sublimación para negocios y marcas. Uniformes, regalos corporativos y artículos con tu logo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="Leodomi logo.jpeg" alt="Leodomi Logo">
+                Leodomi
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="playeras.html">Playeras</a></li>
+                <li><a href="tazas.html">Tazas</a></li>
+                <li><a href="termos.html">Termos</a></li>
+                <li><a href="negocios.html" class="active">Negocios (B2B)</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero B2B -->
+    <section class="hero b2b-hero fade-in" style="background-color: var(--primary-blue); color: white;">
+        <div class="container text-center">
+            <h1 style="color: white; font-size: clamp(2rem, 5vw, 3rem);">Sublimación para Negocios y Marcas</h1>
+            <p style="color: #eee; font-size: 1.2rem; max-width: 700px; margin: 0 auto 2rem;">Uniformes, regalos corporativos y artículos con tu logo. Ideal para eventos, campañas y equipos fortaleciendo tu identidad corporativa.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-whatsapp" style="background-color: #0b9e59;" onclick="contactarVendedor('manuel')">Hablar con Director Comercial (Manuel)</button>
+                <button class="btn btn-whatsapp" onclick="contactarVendedor('erika')">Atención General (Erika)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios (Cards) -->
+    <section class="section bg-white fade-in">
+        <div class="container text-center">
+            <h2 class="section-title">¿Por qué elegirnos para tu empresa?</h2>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                <div class="card" style="padding: 1.5rem; justify-content: center; align-items: center;">
+                    <h4 style="color: var(--primary-red); margin-bottom: 0.5rem;">Identidad</h4>
+                    <p style="font-size: 0.95rem;">Refuerza la identidad visual de tu marca.</p>
+                </div>
+                <div class="card" style="padding: 1.5rem; justify-content: center; align-items: center;">
+                    <h4 style="color: var(--primary-red); margin-bottom: 0.5rem;">Utilidad</h4>
+                    <p style="font-size: 0.95rem;">Regalos corporativos que sí se usan a diario.</p>
+                </div>
+                <div class="card" style="padding: 1.5rem; justify-content: center; align-items: center;">
+                    <h4 style="color: var(--primary-red); margin-bottom: 0.5rem;">Volumen</h4>
+                    <p style="font-size: 0.95rem;">Precios y pedidos especiales por volumen.</p>
+                </div>
+                <div class="card" style="padding: 1.5rem; justify-content: center; align-items: center;">
+                    <h4 style="color: var(--primary-red); margin-bottom: 0.5rem;">Calidad</h4>
+                    <p style="font-size: 0.95rem;">Producción con enfoque estricto en la calidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soluciones -->
+    <section class="section fade-in">
+        <div class="container">
+            <h2 class="section-title text-center">Nuestras Soluciones Corporativas</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.11.22 PM.jpeg" alt="Regalos Corporativos"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Regalos Corporativos</h3>
+                        <p class="card-desc">Fideliza a tus clientes y empleados con tazas y termos grabados con tu marca.</p>
+                        <button class="btn btn-outline" onclick="cotizarProducto('Regalos Corporativos B2B', 'manuel')" style="width: 100%;">Cotizar Solución</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.11.50 PM.jpeg" alt="Uniformes"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Uniformes o Equipo</h3>
+                        <p class="card-desc">Playeras para todo tu equipo de trabajo. Uniformidad, frescura y representación.</p>
+                        <button class="btn btn-outline" onclick="cotizarProducto('Uniformes B2B', 'manuel')" style="width: 100%;">Cotizar Solución</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.59.20 PM.jpeg" alt="Activaciones"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Eventos y Activaciones</h3>
+                        <p class="card-desc">Kits personalizados para congresos, aniversarios o eventos de lanzamiento.</p>
+                        <button class="btn btn-outline" onclick="cotizarProducto('Kits Eventos B2B', 'manuel')" style="width: 100%;">Cotizar Solución</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería/Catálogo B2B -->
+    <section class="section fade-in" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title text-center">Catálogo de Opciones para Negocios</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.09.23 PM (1).jpeg" alt="Producto Corporativo"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Kit Corporativo</h3>
+                        <p class="card-desc">Personalización en varios artículos para regalar a colaboradores.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Kit Corporativo', 'manuel')">Cotizar Especial</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.09.24 PM (1).jpeg" alt="Producto Corporativo"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Regalos Fin de Año</h3>
+                        <p class="card-desc">Opciones premium para impresionar a clientes de alto valor.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Regalos de Fin de Año', 'manuel')">Cotizar Especial</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.09.24 PM (2).jpeg" alt="Producto Corporativo"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Artículos de Oficina</h3>
+                        <p class="card-desc">Tazas y termos grabados con la imagen de tu marca.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Artículos de Oficina', 'manuel')">Cotizar Especial</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.09.24 PM (3).jpeg" alt="Producto Corporativo"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Uniformes Personalizados</h3>
+                        <p class="card-desc">Vestimenta con bordado o sublimación para todo tu equipo.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Uniformes Personalizados', 'manuel')">Cotizar Especial</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.09.24 PM (4).jpeg" alt="Producto Corporativo"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Promocionales</h3>
+                        <p class="card-desc">Detalles para obsequiar masivamente en tus activaciones.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Promocionales', 'manuel')">Cotizar Especial</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrap"><img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.09.23 PM.jpeg" alt="Producto Corporativo"></div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Kits de Bienvenida</h3>
+                        <p class="card-desc">Da la mejor primera impresión a tus nuevos talentos.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Kits de Bienvenida', 'manuel')">Cotizar Especial</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requisitos para Cotizar (Formulario simple) -->
+    <section class="section bg-white fade-in">
+        <div class="container">
+            <h2 class="section-title text-center">Solicita tu Cotización B2B</h2>
+            <p class="text-center" style="max-width: 600px; margin: 0 auto 2rem; color: var(--text-muted);">Llena este formulario rápido. Te enviaremos a WhatsApp con el formato listo para que nuestro Director Comercial te asista.</p>
+            
+            <div class="form-container">
+                <form id="b2b-form">
+                    <div class="form-group">
+                        <label for="empresa">Nombre de la Empresa *</label>
+                        <input type="text" id="empresa" class="form-control" required placeholder="Ej. Comercializadora ABC">
+                    </div>
+                    <div class="form-group">
+                        <label for="producto">Producto de Interés *</label>
+                        <input type="text" id="producto" class="form-control" required placeholder="Ej. 50 Playeras Polo">
+                    </div>
+                    <div class="form-group">
+                        <label for="cantidad">Cantidad Estimada *</label>
+                        <input type="number" id="cantidad" class="form-control" required placeholder="Ej. 50">
+                    </div>
+                    <div class="form-group">
+                        <label for="logo">¿Tienes manual de marca o logo ya diseñado?</label>
+                        <select id="logo" class="form-control">
+                            <option value="Sí, lo tengo listo">Sí, lo tengo listo</option>
+                            <option value="No, requiero apoyo con diseño">No, requiero apoyo con diseño</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="fecha">Fecha Tentativa de Entrega</label>
+                        <input type="date" id="fecha" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="ciudad">Ciudad / Estado de Entrega *</label>
+                        <input type="text" id="ciudad" class="form-control" required placeholder="Ej. CMDX">
+                    </div>
+                    <button type="submit" class="btn btn-whatsapp" style="width: 100%; font-size: 1.1rem; padding: 15px;">Enviar a WhatsApp de Manuel</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp -->
+    <div class="wa-floating-container">
+        <div class="wa-options" id="wa-options">
+            <div class="wa-option-btn" onclick="contactarVendedor('erika')">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="var(--wa-green)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.122 1.528 5.86L.333 23.667l5.962-1.144C8.01 23.473 9.957 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.956c-1.802 0-3.511-.461-5.02-1.3l-.36-.201-3.738.718.73-3.568-.225-.365C2.472 15.694 2.044 13.9 2.044 12c0-5.495 4.461-9.956 9.956-9.956s9.956 4.461 9.956 9.956c0 5.495-4.461 9.956-9.956 9.956z"/></svg> 
+                Escribir a Erika
+            </div>
+            <div class="wa-option-btn" onclick="contactarVendedor('manuel')">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="var(--wa-green)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.122 1.528 5.86L.333 23.667l5.962-1.144C8.01 23.473 9.957 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.956c-1.802 0-3.511-.461-5.02-1.3l-.36-.201-3.738.718.73-3.568-.225-.365C2.472 15.694 2.044 13.9 2.044 12c0-5.495 4.461-9.956 9.956-9.956s9.956 4.461 9.956 9.956c0 5.495-4.461 9.956-9.956 9.956z"/></svg>
+                Escribir a Manuel
+            </div>
+        </div>
+        <button class="wa-main-btn" id="wa-main-btn" aria-label="Opciones de WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.122 1.528 5.86L.333 23.667l5.962-1.144C8.01 23.473 9.957 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.956c-1.802 0-3.511-.461-5.02-1.3l-.36-.201-3.738.718.73-3.568-.225-.365C2.472 15.694 2.044 13.9 2.044 12c0-5.495 4.461-9.956 9.956-9.956s9.956 4.461 9.956 9.956c0 5.495-4.461 9.956-9.956 9.956z"/></svg>
+        </button>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 LEODOMI Sublimación. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

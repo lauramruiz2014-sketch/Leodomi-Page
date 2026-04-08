@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEODOMI Sublimación | Personalizamos tus ideas</title>
+    <meta name="description" content="Regalos, detalles y soluciones para empresas. Diseños a tu medida en tazas, termos y playeras.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="Leodomi logo.jpeg" alt="Leodomi Logo">
+                Leodomi
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="playeras.html">Playeras</a></li>
+                <li><a href="tazas.html">Tazas</a></li>
+                <li><a href="termos.html">Termos</a></li>
+                <li><a href="negocios.html">Negocios (B2B)</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero hero-main fade-in">
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1 style="color: white; text-shadow: 0 4px 6px rgba(0,0,0,0.5);">Personalizamos tus ideas en productos que sí se usan</h1>
+            <p style="color: #e2e8f0; font-size: 1.25rem; font-weight: 400; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">Regalos, detalles y soluciones para empresas. Diseños a tu medida.</p>
+            <div class="hero-buttons">
+                <a href="#categorias" class="btn btn-primary" style="box-shadow: 0 4px 15px rgba(211,47,47,0.4);">Ver Catálogo</a>
+                <button class="btn btn-whatsapp" onclick="document.getElementById('wa-main-btn').click();">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                        <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.122 1.528 5.86L.333 23.667l5.962-1.144C8.01 23.473 9.957 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.956c-1.802 0-3.511-.461-5.02-1.3l-.36-.201-3.738.718.73-3.568-.225-.365C2.472 15.694 2.044 13.9 2.044 12c0-5.495 4.461-9.956 9.956-9.956s9.956 4.461 9.956 9.956c0 5.495-4.461 9.956-9.956 9.956z"/>
+                    </svg> Cotizar por WhatsApp
+                </button>
+            </div>
+            
+            <div class="hero-video-wrapper" style="position: relative;">
+                <video id="video1" controls playsinline loop style="width: 100%; border-radius: 12px;" 
+                       onmouseenter="this.play()" 
+                       onmouseleave="this.pause()">
+                    <source src="Video pagina principal 1.mp4" type="video/mp4">
+                    Tu navegador no soporta el video.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Ganchos -->
+    <section class="section bg-white fade-in">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                <div class="card text-center" style="padding: 1.5rem;">
+                    <h3 style="margin: 0; color: var(--primary-red);">🎨 Diseños 100% personalizados</h3>
+                </div>
+                <div class="card text-center" style="padding: 1.5rem;">
+                    <h3 style="margin: 0; color: var(--primary-red);">🎁 Ideal para regalos y fechas especiales</h3>
+                </div>
+                <div class="card text-center" style="padding: 1.5rem;">
+                    <h3 style="margin: 0; color: var(--primary-red);">🏢 Pedidos para empresas y eventos</h3>
+                </div>
+                <div class="card text-center" style="padding: 1.5rem;">
+                    <h3 style="margin: 0; color: var(--primary-red);">⚡ Atención rápida por WhatsApp</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Categorías del Catálogo -->
+    <section id="categorias" class="section fade-in">
+        <div class="container">
+            <h2 class="section-title">Explora nuestro catálogo</h2>
+            <div class="grid">
+                <!-- Playera -->
+                <a href="playeras.html" class="card">
+                    <div class="card-img-wrap">
+                        <img src="Playeras/Playera1.jpeg" alt="Playeras">
+                    </div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Playeras</h3>
+                        <p class="card-desc">Perfectas para regalos, equipos y marca personal.</p>
+                        <span class="btn btn-outline">Ver más</span>
+                    </div>
+                </a>
+                <!-- Taza -->
+                <a href="tazas.html" class="card">
+                    <div class="card-img-wrap">
+                        <img src="Tazas/Taza1.jpeg" alt="Tazas">
+                    </div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Tazas</h3>
+                        <p class="card-desc">Un detalle útil, emotivo y a tu estilo.</p>
+                        <span class="btn btn-outline">Ver más</span>
+                    </div>
+                </a>
+                <!-- Termos -->
+                <a href="termos.html" class="card">
+                    <div class="card-img-wrap">
+                        <img src="Termos/Termo2.jpeg" alt="Termos">
+                    </div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Termos</h3>
+                        <p class="card-desc">Para oficina, gym y uso diario.</p>
+                        <span class="btn btn-outline">Ver más</span>
+                    </div>
+                </a>
+                <!-- B2B -->
+                <a href="negocios.html" class="card">
+                    <div class="card-img-wrap">
+                        <img src="sublimación para negocios/WhatsApp Image 2026-03-25 at 6.59.20 PM.jpeg" alt="Sublimación para Negocios">
+                    </div>
+                    <div class="card-content text-center">
+                        <h3 class="card-title">Sublimación Negocios</h3>
+                        <p class="card-desc">Uniformes y regalos corporativos por volumen.</p>
+                        <span class="btn btn-outline">Ver detalles</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Así funciona -->
+    <section class="section bg-white fade-in">
+        <div class="container">
+            <h2 class="section-title">¿Cómo hacer tu pedido?</h2>
+            <div class="steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h4 style="color: var(--primary-brown);">Elige tu producto</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Revisa el catálogo (Termos, Tazas, Playeras).</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h4 style="color: var(--primary-brown);">Envíanos tu idea</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Mándanos tu logo, fase o diseño base.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h4 style="color: var(--primary-brown);">Cotizamos detalles</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Confirmamos precios por WhatsApp rápidamente.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h4 style="color: var(--primary-brown);">Producción y Entrega</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Creamos tu pieza y programamos la entrega.</p>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <button class="btn btn-primary" onclick="contactarVendedor('erika')">Iniciar Cotización</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Video 2: Mira cómo queda -->
+    <section class="section fade-in">
+        <div class="container text-center">
+            <h2 class="section-title" style="margin-bottom: 1rem;">Mira cómo queda en la vida real</h2>
+            <p style="max-width: 600px; margin: 0 auto 2rem;">Proceso y resultados reales. Una técnica impecable y colores vibrantes.</p>
+            <div class="hero-video-wrapper" style="max-width: 600px; margin-top: 0;">
+                <video id="video2" controls playsinline loop style="width: 100%; border-radius: 12px;"
+                       onmouseenter="this.play()" 
+                       onmouseleave="this.pause()">
+                    <source src="Video plagina principal 2.mp4" type="video/mp4">
+                    Tu navegador no soporta el video.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Destacados del Catálogo -->
+    <section class="section bg-white fade-in">
+        <div class="container">
+            <h2 class="section-title">Destacados del Mes</h2>
+            <div class="grid">
+                <!-- Destacado 1 -->
+                <div class="card">
+                    <div class="card-img-wrap"><img src="Playeras/Playera2.jpeg" alt="Playera Negra"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Playera Clásica</h3>
+                        <p class="card-desc">Corte perfecto para llevar tu diseño único. Colores sólidos y duraderos.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Playera Clásica', 'erika')">Cotizar</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destacado 2 -->
+                <div class="card">
+                    <div class="card-img-wrap"><img src="Tazas/Taza8.jpeg" alt="Taza Especial"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Taza Personalizada</h3>
+                        <p class="card-desc">Detalles en alta definición. Resiste microondas y lavavajillas.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Taza Personalizada', 'erika')">Cotizar</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destacado 3 -->
+                <div class="card">
+                    <div class="card-img-wrap"><img src="Termos/Termo5.jpeg" alt="Termo Delgado"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Termo Metálico</h3>
+                        <p class="card-desc">Conserva la temperatura. Perfecto para el día a día.</p>
+                        <div class="card-action">
+                            <button class="btn btn-whatsapp" onclick="cotizarProducto('Termo Metálico', 'erika')">Cotizar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Sección Final CTA -->
+    <section class="section fade-in" style="background-color: var(--primary-brown); color: white; border-radius: 12px; margin: 2rem auto; max-width: 1100px; padding: 4rem 2rem;">
+        <div class="container text-center" style="padding: 0;">
+            <h2 style="color: white;">¿Listo para crear el tuyo?</h2>
+            <p style="color: #eee; font-size: 1.1rem; margin-bottom: 2rem;">Te respondemos con opciones, precio y tiempos de entrega.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-whatsapp" onclick="document.getElementById('wa-main-btn').click();" style="font-size: 1.2rem; padding: 15px 30px;">
+                    Escríbenos por WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp -->
+    <div class="wa-floating-container">
+        <div class="wa-options" id="wa-options">
+            <div class="wa-option-btn" onclick="contactarVendedor('erika')">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="var(--wa-green)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.122 1.528 5.86L.333 23.667l5.962-1.144C8.01 23.473 9.957 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.956c-1.802 0-3.511-.461-5.02-1.3l-.36-.201-3.738.718.73-3.568-.225-.365C2.472 15.694 2.044 13.9 2.044 12c0-5.495 4.461-9.956 9.956-9.956s9.956 4.461 9.956 9.956c0 5.495-4.461 9.956-9.956 9.956z"/></svg> 
+                Escribir a Erika
+            </div>
+            <div class="wa-option-btn" onclick="contactarVendedor('manuel')">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="var(--wa-green)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.122 1.528 5.86L.333 23.667l5.962-1.144C8.01 23.473 9.957 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.956c-1.802 0-3.511-.461-5.02-1.3l-.36-.201-3.738.718.73-3.568-.225-.365C2.472 15.694 2.044 13.9 2.044 12c0-5.495 4.461-9.956 9.956-9.956s9.956 4.461 9.956 9.956c0 5.495-4.461 9.956-9.956 9.956z"/></svg>
+                Escribir a Manuel
+            </div>
+        </div>
+        <button class="wa-main-btn" id="wa-main-btn" aria-label="Opciones de WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.122 1.528 5.86L.333 23.667l5.962-1.144C8.01 23.473 9.957 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.956c-1.802 0-3.511-.461-5.02-1.3l-.36-.201-3.738.718.73-3.568-.225-.365C2.472 15.694 2.044 13.9 2.044 12c0-5.495 4.461-9.956 9.956-9.956s9.956 4.461 9.956 9.956c0 5.495-4.461 9.956-9.956 9.956z"/></svg>
+        </button>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 LEODOMI Sublimación. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
